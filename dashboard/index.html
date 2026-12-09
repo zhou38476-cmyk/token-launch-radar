@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Launch Radar — pre-token protocols ranked by implied launch value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Token Launch Radar</h1>
+    <p class="tagline">Protocols that record no token yet, ranked by what a token would be worth if their record stayed as it is.</p>
+  </div>
+  <dl class="meta">
+    <div><dt>Snapshot</dt><dd>DefiLlama, 2026-11-14</dd></div>
+    <div><dt>Source</dt><dd id="source">DefiLlama protocols</dd></div>
+    <div><dt>Model</dt><dd id="model-ver">radar-2</dd></div>
+    <div><dt>Board</dt><dd id="counts">—</dd></div>
+  </dl>
+  <p class="formula" id="formula">implied = TVL &times; category multiple &times; momentum &times; maturity</p>
+  <p class="note">“No token recorded” means the snapshot carries no market cap, CoinGecko id or symbol for the protocol — it is the record, not proof that no token exists.</p>
+</header>
+
+<nav class="tabs" aria-label="Board view">
+  <button type="button" class="tab active" data-tab="pre" aria-pressed="true">Pre-token</button>
+  <button type="button" class="tab" data-tab="live" aria-pressed="false">Live token</button>
+</nav>
+
+<section class="controls">
+  <label class="search">Search
+    <input id="search" type="search" placeholder="Protocol name or slug" autocomplete="off">
+  </label>
+  <label>Category
+    <select id="category"><option value="">All categories</option></select>
+  </label>
+  <label>Chain
+    <select id="chain"><option value="">All chains</option></select>
+  </label>
+  <label>Sort by
+    <select id="sort">
+      <option value="implied">Implied value</option>
+      <option value="tvl">TVL</option>
+      <option value="change">7d change</option>
+      <option value="age">Age</option>
+    </select>
+  </label>
+  <label class="check"><input id="points" type="checkbox"> Has a verified points program</label>
+  <p class="stats" id="stats" aria-live="polite"></p>
+</section>
+
+<main>
+  <table id="board">
+    <thead>
+      <tr>
+        <th class="num">Rank</th>
+        <th>Protocol</th>
+        <th class="num">TVL</th>
+        <th class="num">7d</th>
+        <th class="num">Age</th>
+        <th class="num">Implied value</th>
+        <th>Token</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="empty" id="empty" hidden>No protocols match these filters.</p>
+</main>
+
+<aside id="detail" aria-label="Protocol detail" hidden>
+  <button type="button" id="close" aria-label="Close detail">&times;</button>
+  <div id="detail-body"></div>
+</aside>
+
+<footer>
+  <p>Model radar-2: implied value = TVL &times; category multiple &times; momentum &times; maturity. The category multiple is the median market-cap/TVL of the same category among protocols that already list a token (five or more samples, otherwise the global median), winsorized to 0.3–3.0. Momentum follows the seven-day TVL change; maturity follows how long the protocol has run with no token. Farm plans state a cost and a time for each step; a plan that says no verified points program was found means exactly that — do not farm it expecting an airdrop.</p>
+  <p>Data: DefiLlama snapshot of 2026-11-14. This page makes no network requests.</p>
+</footer>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,770 @@
+[
+ {
+  "name": "Sentora Curator",
+  "points_program": "none-found",
+  "airdrop_status": "no-announcement",
+  "farm_steps": [
+   "在 https://sentora.com/ 浏览公开金库（public Vaults），确认资产、链与条款后再决定是否存入",
+   "用小额资金存入一个 Sentora 策略金库并长期持有（第三方撸毛指南建议约 $100 起步，仅供参考）",
+   "每月复查一次仓位，视情况追加或再平衡，保持链上活跃记录",
+   "关注 Sentora 官方 X 与官网公告，积分/空投消息只认官方渠道",
+   "切勿购买任何自称 Sentora 代币的资产——官方已明确无代币、无空投公告"
+  ],
+  "evidence_urls": [
+   "https://www.coindaro.com/projects/sentora-defi-vault-curator/",
+   "https://airdropcomp.com/airdrops/sentora/",
+   "https://oakresearch.io/en/projects/sentora"
+  ],
+  "confidence": "high",
+  "notes": "机构级金库策展方，无代币、无空投公告；第三方撸毛指南纯属推测。金库以机构/大额资金为主，散户小额存入未必有空投资格；注意底层借贷协议风险与金库费用/锁仓条款。"
+ },
+ {
+  "name": "Veda",
+  "points_program": "Veda Points",
+  "airdrop_status": "rumored",
+  "farm_steps": [
+   "打开 Veda 积分页查看当前赛季与合格金库（https://veda.tech，积分仪表盘）",
+   "将 wETH/wBTC/USDC 等存入 Veda 驱动的金库，如 ether.fi Liquid 金库或 Lombard DeFi Vault",
+   "长期持有金库份额：积分按 USD 余额 × 0.01 × 持有天数累计，长期持有更划算",
+   "同一笔存款可叠加合作方积分（如 ether.fi 会员积分、Lombard Lux），优先选多重积分的金库",
+   "定期在积分仪表盘核对积分，关注 Veda 官方 X 是否宣布积分兑换/代币计划"
+  ],
+  "evidence_urls": [
+   "https://blog.web3wagmi.com/veda-guide",
+   "https://airdrops.io/veda/",
+   "https://cointeeth.com/news-flash/650895",
+   "https://www.coindaro.com/projects/veda-vaults-boringvault-defi/"
+  ],
+  "confidence": "high",
+  "notes": "Veda Points 自 2024 年 10 月上线、多赛季运行，积分不可转让；官方从未承诺积分会兑换成代币、也未宣布代币计划。Veda 积分活动曾排除美国等受限地区用户；警惕任何 VEDA 预售/领取链接，均为诈骗。"
+ },
+ {
+  "name": "Gauntlet",
+  "points_program": "none-found",
+  "airdrop_status": "no-announcement",
+  "farm_steps": [
+   "在 Morpho（https://app.morpho.org）筛选 Gauntlet 策展的金库，确认资产、链与 APY",
+   "存入 USDC/ETH 等蓝筹资产到 Gauntlet 策展金库并长期持有",
+   "加入 Arc Earn Vault 等候名单（Gauntlet 策展的 USDC 金库，Arc Portal 上线，Gauntlet 表示有意提供奖励，但不保证）",
+   "每月检查一次仓位与金库参数变化，保持活跃",
+   "关注 Gauntlet 官网 https://www.gauntlet.xyz 与官方 X，积分/代币消息只认官方"
+  ],
+  "evidence_urls": [
+   "https://naut.so/articles/crypto-airdrop-projects-17-funded-teams-no-token",
+   "https://dropit.space/en/airdrop/arc-earn-vault",
+   "https://99bitcoins.com/coins/airdrops/"
+  ],
+  "confidence": "high",
+  "notes": "Gauntlet 2026 年 7 月完成 $125M C 轮；截至 2026-12-06 的核查确认其无空投、无积分项目。纯机构策展方，散户只能通过其策展的 Morpho 金库间接参与；Arc Earn Vault 目前为封闭测试且奖励不保证。"
+ },
+ {
+  "name": "Polymarket International",
+  "points_program": "none-found",
+  "airdrop_status": "rumored",
+  "farm_steps": [
+   "在 https://polymarket.com 注册并用 USDC/pUSD 充值（Polygon 链）",
+   "在多个市场进行真实预测交易，分散市场与方向，避免只刷单一市场",
+   "挂 resting limit order 做市以赚取流动性奖励（pUSD 支付），符合条件者还可获 maker 返佣（USDC 日结）",
+   "长期持有符合条件的头寸以赚取 holding rewards",
+   "达到 $10,000 终身交易量后可开通推荐奖励；只认官网、官方 X 与 Discord 的公告，警惕假冒 POLY 领取链接"
+  ],
+  "evidence_urls": [
+   "https://boxmining.com/polymarket-airdrop-token-rumor/",
+   "https://predictdesks.com/blog/guides/polymarket-airdrop",
+   "https://www.polysyncer.com/blog/polymarket-airdrop-2026",
+   "https://whalesays.com/polymarket-airdrop"
+  ],
+  "confidence": "high",
+  "notes": "官方帮助中心（2026-06-24 更新）明确表示未宣布任何 TGE 或空投；传闻依据是 CMO 2025 年 10 月称会有代币和空投、2026 年 2 月 POLY 商标申请、2026 年 10 月 Bloomberg 称公司在权衡 IPO 与发币。预测市场头寸可能全额亏损；2026 年 3 月 30 日起多数品类收 taker 费；美国用户走单独的 Polymarket US 应用，是否计入空投未知。"
+ },
+ {
+  "name": "Upshift",
+  "points_program": "Upshift Points Program (Season 2)",
+  "airdrop_status": "rumored",
+  "farm_steps": [
+   "打开官方积分页 https://app-v2.upshift.finance/points 连接钱包查看当前倍率与任务",
+   "存入 USDC/ETH/BTC/HYPE 等资产到 Upshift 金库（HyperEVM 的 WHYPE/uBTC 金库或多链金库），TVL 达 $750M 前存款享 5x 加成",
+   "用 upUSDC/up tBTC 在 Pendle 做 LP 或持有 YT（官方标注 5x–10x），或在 Morpho 存 upUSDC（5x）、Euler 存 hgETH/WETH（2.5x–5x）叠加积分",
+   "每周完成官方 bonus missions（桥接、质押、投票等）拿即时积分加成，并用推荐链接（推荐人得被推荐人积分的 15%）",
+   "长期持有：积分随时间衰减发放，早期参与者赚得更多；定期回积分页查看新任务"
+  ],
+  "evidence_urls": [
+   "https://app-v2.upshift.finance/points",
+   "https://coinlaunch.space/projects/upshift-finance/",
+   "https://www.airdropguild.com/upshift-airdrop-farming-yield-strategies-on-hyperevm/",
+   "https://www.drops.bot/airdrops/upcoming/upshift"
+  ],
+  "confidence": "high",
+  "notes": "积分项目为官方 Season 2（2025 年 4 月 2 日 S1 上线、7 月 2 日 S2 上线），但官方未确认代币/TGE，空投仍属推测。金库为非托管但底层涉及 Pendle/Morpho/Euler 等协议，有智能合约与策略风险；HyperEVM 金库提款期 WHYPE 约 25 小时、uBTC 约 3 天。"
+ },
+ {
+  "name": "Defi Saver Asset Management",
+  "points_program": "none-found",
+  "airdrop_status": "no-announcement",
+  "farm_steps": [
+   "在 https://defisaver.com/ 连接钱包，开设 Maker/Aave/Compound 等 CDP/借贷仓位",
+   "存入 ETH 或稳定币作为抵押品并保持仓位，维持健康因子 > 2 以远离清算",
+   "每月做一次小额借入并偿还，保持链上活跃记录",
+   "可试用其自动化策略（自动还款、杠杆管理）增加交互深度，但先小额测试",
+   "关注 DeFi Saver 官方 X 与官网，积分/空投消息只认官方"
+  ],
+  "evidence_urls": [
+   "https://airdropcomp.com/airdrops/defi-saver/",
+   "https://99bitcoins.com/coins/airdrops/",
+   "https://0xzx.com/en/drops"
+  ],
+  "confidence": "medium",
+  "notes": "未发现任何官方积分项目或空投公告；现有撸毛指南均为第三方推测。DeFi Saver 是老牌 CDP 管理工具（2019 年起），无代币是其长期状态，发币概率不确定。借贷有清算风险，务必保持高健康因子；仅限以太坊主网及 Arbitrum/Optimism/Base。"
+ },
+ {
+  "name": "Nonce Capital",
+  "points_program": "none-found",
+  "airdrop_status": "no-announcement",
+  "farm_steps": [
+   "打开 https://nonce-capital.xyz/ 确认其策展的金库入口（主要通过 ether.fi Liquid 金库与 Midas 代币化基金等合作方产品）",
+   "在 ether.fi Liquid 等由 Nonce Capital 策展的金库中存入 ETH/稳定币并长期持有",
+   "同时领取合作方积分（如 ether.fi 会员积分），Nonce 本身无积分可领",
+   "每月复查一次仓位与金库策略变化，并根据最新公告决定是否调整或退出",
+   "关注 Nonce Capital 与 ether.fi 官方渠道，积分/代币消息只认官方"
+  ],
+  "evidence_urls": [
+   "https://veda.tech/ecosystem/nonce-capital",
+   "https://defillama.com/protocol/nonce-capital",
+   "https://www.diadata.org/map/defi-vaults-lending/protocol/nonce-capital/",
+   "https://0xzx.com/en/drops"
+  ],
+  "confidence": "low",
+  "notes": "未发现任何积分项目或官方空投说法；个别聚合站将其标注为 Confirmed，但同一来源的 FAQ 也承认无代币 TVL 只是线索、并非已确认的空投，不可采信。协议 2026 年 9 月才上榜、TVL 约 $430M，且 DIA 记录其未发布审计报告；策展方无直接面向散户的入口，需经合作方金库参与。"
+ },
+ {
+  "name": "Galaxy Curation",
+  "points_program": "none-found",
+  "airdrop_status": "no-announcement",
+  "farm_steps": [
+   "在 Morpho（https://app.morpho.org）筛选 Galaxy Curation 策展的金库（Quality/Enhanced 两档风险等级）",
+   "存入 USDC 等稳定币到 Galaxy 策展的 Morpho 金库并长期持有",
+   "或在 Solana 的 Kamino 存入 Galaxy USDC / Galaxy USDT 金库（2026 年 9 月上线）",
+   "每月复查仓位，注意部分金库（如 StableEarn Prime PYUSD）可提取比例较低",
+   "关注 Galaxy 官方渠道，积分/代币消息只认官方"
+  ],
+  "evidence_urls": [
+   "https://skybitcoins.com/dapp/galaxy-curation",
+   "https://www.diadata.org/map/defi-vaults-lending/protocol/galaxy-curation/",
+   "https://news.finex.cz/?view=raw&asset=USDC&type=cryptocurrency&brief=cryptocurrency&page=35",
+   "https://www.cryptonequity.com/airdrops/?status=Confirmed"
+  ],
+  "confidence": "low",
+  "notes": "未发现任何积分项目或官方空投说法；个别聚合站将其标注为 Confirmed，但无官方依据，不可采信。Galaxy Digital 是上市公司，其策展业务面向机构（通过 Fireblocks Earn 分销），散户只能经 Morpho/Kamino 金库间接参与；DIA 记录其未发布审计报告，部分金库流动性/可提取比例需留意。"
+ },
+ {
+  "name": "Tydro",
+  "points_program": "TydroInkPoints (Season 2)",
+  "airdrop_status": "confirmed",
+  "farm_steps": [
+   "桥接资产到 Ink 链（Kraken 的 OP Superchain L2），打开 https://tydro.com/ 连接钱包",
+   "在 wETH/USDT0/USDC/USDG 等市场存入资产赚取每周分配的 TydroInkPoints（2026-11-11 至 11-18 当周池子为 76,150 分，按仓位分配）",
+   "小额借入并偿还以赚取借款端积分，保持健康因子 > 1，远离清算线",
+   "每周在 Merkl（app.merkl.xyz）用同一钱包领取已累积的 Ink Points",
+   "结合 Kraken Pro 交易（每周一发放积分）与 Ink 生态其他任务叠加积分；关注 Ink 官方公告确认 TGE 与积分兑换规则"
+  ],
+  "evidence_urls": [
+   "https://www.nreferral.com/blog/kraken-ink-points-ways-to-earn",
+   "https://criptomoneda.ninja/en/airdrops/tydro/",
+   "https://ink.web3guides.com/",
+   "https://airdropcomp.com/airdrops/tydro/"
+  ],
+  "confidence": "high",
+  "notes": "INK 代币及空投已由 Kraken 于 2025 年 7 月 24 日官方宣布，将通过 Kraken Drops 向符合条件的 Kraken 客户与生态参与者发放；Tydro 被 Ink 基金会列为三大 INK 分配路径之一，Season 2 积分进行中。但积分兑换 INK 的比例、S2 结束时间与 TGE 日期均未公布，积分本身不保证分配。注意：2026 年 10 月底 Tydro 曾应风险顾问建议冻结市场，10 月 30 日逐步恢复；借贷有清算风险。"
+ },
+ {
+  "name": "RockawayX",
+  "points_program": "none-found",
+  "airdrop_status": "no-announcement",
+  "farm_steps": [
+   "打开 Morpho 金库页 https://app.morpho.org/vaults?curators=rockawayx 筛选 RockawayX 策展金库（USDC Prime、USDC Yield、wETH）",
+   "存入 USDC 或 wETH 到对应金库并长期持有（注意 USDC Prime 参数变更有 7 天 timelock，USDC Yield/wETH 为 3 天）",
+   "或在 Solana 的 Kamino 存入 RockawayX RWA 金库（2026 年 2 月上线）",
+   "每月复查仓位与金库费率（部分金库业绩费 5%–10%）",
+   "关注 https://rockawayx.com/ 官方公告，积分/代币消息只认官方"
+  ],
+  "evidence_urls": [
+   "https://www.rockawayx.com/insights/rockawayx-launches-three-curated-vaults-on-morpho",
+   "https://cryptocoinbeat.com/ratings/vault-curators",
+   "https://castlelabs.io/research/institutional-vaults",
+   "https://app.morpho.org/vaults?curatorAddressesFilter=0xe5e2Baf96198c56380dDD5E992D7d1ADa0e989c0"
+  ],
+  "confidence": "medium",
+  "notes": "未发现任何积分项目或空投说法。注意同名混淆：搜索到的 RocX（Base Sepolia 测试网、AE 积分、OG SBT）是完全不同的项目，与 RockawayX 无关，切勿按 RocX 指南操作。RockawayX 是投资机构（管理超 $20 亿资产），策展业务 2026 年 2 月才上线，历史较短、未经大行情压力测试；金库以 RWA/私人信贷为主，有底层信贷与智能合约风险。"
+ },
+ {
+  "airdrop_status": "rumored — Official points program is live (docs.symbiotic.fi), but the team has never promised points convert to a token.",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://docs.symbiotic.fi/get-started/resources/points-program",
+   "https://altrookie.com/airdrop/symbiotic",
+   "https://CryptoRank.io/drophunting/symbiotic-activity219"
+  ],
+  "farm_steps": [
+   "在 https://symbiotic.fi（app.symbiotic.fi）连接钱包，浏览开放的抵押金库（wstETH、cbETH、sUSDe、WBTC 等）；只有金库有额度时再存入",
+   "优先选择已委托的活跃金库而非闲置的预存金库——Season 2 / Core V2 对已委托抵押品支付更高积分（V2：每小时积分 = 已分配 TVL × 0.001）",
+   "也可以通过接入 Symbiotic 的 LRT 存入（如 Mellow 或 Ether.fi），同时叠加 Symbiotic 积分 + LRT 积分；存入前先确认倍率",
+   "长期持有仓位，用同一钱包在 https://symbiotic.fi 查看积分；积分按金额与持有时长按小时/天累积",
+   "关注 Symbiotic 官方 X 与文档的代币公告；不要通过私信里的链接连接钱包——搜索中发现的 symbioticfi.info 领取站是仿冒网站"
+  ],
+  "name": "Symbiotic",
+  "notes": "积分项目真实存在且有文档，但团队约两年以来从未承诺积分会兑换成代币；再质押抵押品有罚没/智能合约风险，金库额度很快会被存满。除了存款本金外只有 gas 成本。",
+  "points_program": "Symbiotic Points (Season 2 / Core V2)"
+ },
+ {
+  "airdrop_status": "rumored — Voyage Points are documented as redeemable for future CIAN rewards and whitelist spots give eligibility for CIAN tokens upon launch, but no token/TGE date is confirmed.",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://www.gate.com/learn/articles/a-comprehensive-guide-to-cian/6936",
+   "https://www.cian.app/grandadventure",
+   "https://airdropcomp.com/airdrops/cian-protocol/"
+  ],
+  "farm_steps": [
+   "在 https://yieldlayer.cian.app/ 的策略/金库中存入资产——CIAN 积分按存款的非杠杆价值累积",
+   "在积分门户（point.cian.app/point，Gate Learn 指南引用）追踪 Voyage 积分，留意倍率活动（如过去的 Sonic/Berachain 金库提供 2 倍 CIAN 积分）",
+   "完成 Galxe 任务领取 OAT，计入 Voyage 积分（Voyage 积分 = 等级积分 × 奖励倍率）",
+   "加入 CIAN 大使计划 / Discord 提案频道，赚取大使积分与提案反馈积分；白名单名额在 Twitter Space 与社区电话会议中发放",
+   "把存款放在同时能刷合作方积分的策略里（如 Babylon、PumpBTC、Pendle），一笔存款叠加多套奖励"
+  ],
+  "name": "CIAN Yield Layer",
+  "notes": "积分系统真实存在，Gate Learn 指南引用 CIAN 官方来源有据可查，但代币承诺只来自白名单/奖励措辞，并无注明日期的 TGE 公告。过去的合作金库（如 Sonic Eco.Earn）曾在活动中途停办，金库专属倍率可能消失。存款/智能合约风险适用。",
+  "points_program": "CIAN Voyage Points (CIAN Points)"
+ },
+ {
+  "airdrop_status": "confirmed — 300M XTEN (30% of 1B supply) allocated to points holders; final snapshot was 00:00 UTC 6 Nov 2026, TGE/trading 30 Nov 2026, terms must be signed in-app by 23:59 UTC 31 Dec 2026.",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://lcinsight.net/news/extendeds-xten-airdrop-300-million-tokens-about-4-29-per-point-sign-by.html",
+   "https://airdrops.io/extended/",
+   "https://cryptobriefing.com/extended-xten-airdrop-nov-29/"
+  ],
+  "farm_steps": [
+   "如果已持有 Xpoints：用赚取积分的钱包登录 Extended 应用 https://app.extended.exchange，在 2026 年 12 月 31 日 23:59 UTC 之前接受 XTEN 社区分配条款——未签署的分配将划入生态基金",
+   "如果积分是通过 Starknet 账户赚取的，签署前先在应用内提名一个有活跃 Extended 账户的自托管 EVM 钱包",
+   "签署后 XTEN 会记入 Extended 账户（首批 2026 年 11 月 29 日；之后签署者按日滚动发放）；像其他资产一样提现，只认 Arc 链上官方 XTEN 合约 0x10DEDcBc9601aeC2A941EDbB4D13FcA7Fc820f38",
+   "可选：在应用内质押 XTEN，每日从排放储备中获得奖励（自 2026 年 11 月 30 日起上线），或在 Extended 上交易 XTEN/USDC 现货",
+   "为未来赛季准备：在 Extended 上交易永续合约积累交易量/手续费历史，但注意目前未宣布新的积分赛季——不要假设会有 Season 2 而去刷"
+  ],
+  "name": "Extended Perps",
+  "notes": "关键：积分挖矿已结束——快照为 2026 年 11 月 6 日 00:00 UTC，7000 万积分已全部分发（每分约 4.29 XTEN）。新用户无法再为这次空投赚取 Xpoints；现在只剩已有持有者在 2026 年 12 月 31 日前领取。美国/英国/加拿大及受制裁地区不可领取。谨防假冒 XTEN 领取网站；签署只在官方应用内进行，不花钱。",
+  "points_program": "Extended Points (Xpoints)"
+ },
+ {
+  "airdrop_status": "no-announcement — Official docs run a live points program, but no Mellow token or airdrop has been announced or confirmed.",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://docs.mellow.finance/points/overview",
+   "https://docs.mellow.finance/strategy-vault/rewards",
+   "https://tokenradar.ai/tokens/mellow-protocol"
+  ],
+  "farm_steps": [
+   "在 https://app.mellow.finance/vaults 将 (w)stETH、(W)ETH、wBTC、tBTC、ENA 或 sUSDe 存入 LRT/再质押金库，获得 LRT 份额代币",
+   "持有 LRT：Mellow 积分按每小时 0.00025 × 美元价值累积（例如每 1 万美元每天约 60 分），每小时更新，记在持有 LRT 的地址上",
+   "同时领取合作方积分传递：Mellow 按比例分发 Symbiotic 积分，去中心化验证者金库还有 Obol/SSV 激励（持有 ≥3 天经过快照；不要通过 unstake 再 stake stETH 来刷）",
+   "可选：在 https://app.mellow.finance/defi 列出的 DeFi 集成中使用 LRT（如 Pendle），获得额外收益/倍率，注意各池积分发放速率不同",
+   "在 Mellow 应用/文档中查看积分，关注 @mellowprotocol 的代币公告；不要默认积分等于代币"
+  ],
+  "name": "Mellow Core",
+  "notes": "积分公式有官方文档，但没有代币、没有兑换比例、没有日期——积分可能最终一文不值。金库满额时会暂停新存款；存在托管方/智能合约与再质押（罚没）风险。反刷分规则可能作废积分。",
+  "points_program": "Mellow Points"
+ },
+ {
+  "airdrop_status": "no-announcement — No points program, token, or airdrop found in DefiLlama listing, reviews, or search; only a speculative third-party guide with no evidence.",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://defillama.com/protocol/r25",
+   "https://dappsatlas.com/dapp/r25",
+   "https://airdropcomp.com/airdrops/r25/"
+  ],
+  "farm_steps": [
+   "在 https://www.r25.xyz/ 浏览 R25 金库/产品，存款前先确认各金库的 KYC/最低金额——产品为 RWA 收益币（rcUSD、rcUSDp、rcHY、ibUSD）与 Pharos/Sui 上的 VRPC 私人信贷池",
+   "按风险偏好存入金库（保守的货币市场基金支持 rcUSD，或高收益私人信贷 rcHY/VRPC），持有以赚取金库标明的收益（DefiLlama 池数据显示平均 APY 约 8.3%；TopNod 合作宣传约 12% 基础 + 2% 奖励，为期 1 年）",
+   "如果用 Sui，通过 TopNod 钱包 / Bluefin/Ember 金库合作使用 rcUSD/rcUSDp；在 Pharos 上使用 VRPC 系列（周/半年/季度）",
+   "关注 R25 的 X 并加入社区，以便未来若有积分/代币公告能第一时间看到；在官方 r25.xyz 确认之前，任何'R25 空投'领取页面都视为未经证实",
+   "定期复查：R25 2026 年 4 月才在 DefiLlama 上线，未来可能出现积分项目，但不要为预期中的项目付费"
+  ],
+  "name": "R25",
+  "notes": "未发现积分项目——只有通用存款。额外提醒：DefiLlama 未列出 R25 的审计报告，费用未公开，各金库的收益来源也未公开；存在链下私人信贷风险与发行方风险（BVI 发行方）。airdropcomp 的'指南'只写了'存款 + 关注 X'与 TBA 快照，即没有真实项目。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "no-announcement — No Lagoon-native points program or token airdrop found; Lagoon is vault infrastructure and its vaults pass through third-party points (Resolv, Noon, TAC, FXN, etc.).",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://defillama.com/protocol/lagoon",
+   "https://usual.money/blog/unlocking-new-yield-opportunities-with-usual-vaults",
+   "https://web3.bitget.com/dapp/lagoon-25225"
+  ],
+  "farm_steps": [
+   "在 https://lagoon.finance（app.lagoon.finance）浏览公开金库，按资产、链与披露的策略选择托管方/策略——如 Syntropia USDC（多策略，含积分/空投挖矿）或 9Summits Flagship ETH",
+   "存入金库的计价资产（如 USDC、WETH、USD0++），获得金库份额代币；存款/赎回是异步的（ERC-7540），需留出结算时间",
+   "选择底层策略能刷合作方积分的金库，间接叠加奖励——如 Usual ustUSR++ 金库（stUSR 收益 + Resolv 积分 + USUAL 奖励）或 Noon TAC 金库（Noon 治理积分 + TAC 奖励）",
+   "持有份额代币，在金库页面关注策略更新与合作方空投向份额持有人的分发情况（有些金库在到期时才空投奖励，而非持续发放）",
+   "存款前查看托管方自己的文档（如 Syntropia 的透明度文档），策略与风险完全取决于托管方，而非 Lagoon 本身"
+  ],
+  "name": "Lagoon",
+  "notes": "未核实 Lagoon 原生积分/代币项目。某聚合页（Bitget）称 LAGOON 代币在 Uniswap V3/PancakeSwap 交易，市值约 3,314 美元——未经证实、规模极小，很可能是无关的其他代币；不要把它当作'Lagoon 代币'买入。金库风险取决于托管方（策略、预言机、异步结算）；有些金库锁定存款至到期。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "no-announcement — No confirmed Aera airdrop; official site does not confirm a planned token or launch details (TokenRadar, updated 1 Dec 2026).",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://tokenradar.ai/tokens/aera-finance",
+   "https://bibibi.cc/en/projects/125bb577-8dfb-50d8-b524-f48813bebb9c"
+  ],
+  "farm_steps": [
+   "Aera 是 Gauntlet 搭建的 DAO/国库管理协议——产品面向 DAO/协议/机构，不是散户存款人；先在 https://www.aera.finance 查看是否有任何公开金库对你开放",
+   "如果有公开金库/策略可用，将接受的国库资产（稳定币/原生代币）存入金库并持有——这是未来若有追溯分发时唯一能算数的链上足迹",
+   "关注 Aera/Gauntlet 在 X 与 Aera 文档/博客上的公告，了解 V3 金库上线、守护者/托管方计划或代币消息",
+   "不要把 Aera 与 Aerodrome（AERO，已发币）、Aeredium（AER 社区项目）或 iAero 混淆——名字相近，是不同项目，各有自己的积分项目",
+   "仓位保持小额，就当是产品使用而非挖矿：没有积分计数器可追踪"
+  ],
+  "name": "Aera V3",
+  "notes": "Aera V3 是机构级国库基础设施；散户可挖矿的空间几乎为零，且未披露融资轮次。搜索中找到的任何'Aera 积分/空投'页面讲的都是 Aerodrome/Aeredium/iAero，不是 Aera Finance——同名混淆风险高，务必确认域名是 aera.finance。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "no-announcement — Hyperithm is a regulated institutional asset manager (Tokyo/Seoul, est. 2018) with no native token or points program found; its vault tokens are share tokens, not points.",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://defillama.com/rwa/platform/hyperithm",
+   "https://followin.io/en/kol/4076738895",
+   "https://99bitcoins.com/coins/airdrops/"
+  ],
+  "farm_steps": [
+   "通过官网 https://www.hyperithm.com 与合作前端找到 Hyperithm 托管的金库：Morpho 金库（如以太坊上的 Hyperithm USDC 金库）、Midas mHYPER 金库，以及 Monad 上 Accountable 的 aHYPER/aHYPERBTC delta-neutral 金库",
+   "存入金库资产（如向 Morpho 金库存 USDC，或向 aHYPER 金库存 USDC/cbBTC），获得金库份额代币（mHYPER、aHYPER）；持有以赚取策略收益（delta-neutral/资金费率套利，报告的 APR 约 5–10%）",
+   "领取合作方奖励传递，而非 Hyperithm 积分：mHYPER 持有者曾通过 Merkl 获得合作方空投分发（Lighter、USDai S2 CHIP、CAP）——在 app.merkl.xyz/users 查看资格，在 3 个月窗口内领取，逾期未领会被收回",
+   "存款前注意赎回机制：Accountable 金库按智能合约规定的固定每周时间表处理赎回",
+   "关注 @hyperithm 的 X，了解新金库上线与激励公告（如 Saturn USDC 金库累积 5 倍 Orbital 积分——那是合作方项目，不是 Hyperithm 的）"
+  ],
+  "name": "Hyperithm",
+  "notes": "不要期待 Hyperithm 代币：它是日本金融厅注册、面向合格机构的资产管理公司（东京/首尔，成立于 2018 年），链上金库是基金份额产品。价值来自策略收益 + 合作方空投传递（通过 Merkl 的 Lighter/USDai/CAP），属于偶发性且部分已过期。存在托管方/策略与智能合约风险；部分金库面向机构/有最低门槛。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "rumored — CMO Matthew Modabber said publicly (Oct 2025) 'there will be a token, there will be an airdrop' after the US relaunch, and POLY/$POLY trademarks were filed Feb 2026; but Polymarket Help Center (updated 24 Jun 2026) says no airdrop or token generation event has been announced, with no date, criteria, or contract.",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://www.polycool.live/tools/polymarket-airdrop-checker",
+   "https://airdrops.io/polymarket/",
+   "https://www.polysyncer.com/blog/polymarket-airdrop-2026"
+  ],
+  "farm_steps": [
+   "在 https://polymarket.com 创建账户（邮箱/社交登录；非美国平台不对美国居民开放），并关联 X 账户——Polymarket 曾鼓励关联 X，社区推测这可能是身份/资格信号",
+   "用 USDC 入金，交易你理解的预测市场，分散品类；社区推测的权重包括交易量、市场多样性、活跃天数与复投收益——但官方未公布任何标准，所以只按你本来就愿意接受的价格交易",
+   "交易 Polymarket Perps（Perps 页面已上线），尽量做 maker——Perps 的 maker 可获得每日 pUSD 流动性奖励，perps 活动也是第三方 checker 追踪的链上标准之一",
+   "赚取真实、正在发放的奖励：在接近市场中间价的位置挂 resting limit order，每日赚取 pUSD 流动性奖励（Polygon ERC-20，由 USDC 支持，每日最低 1 美元）；在符合条件的长期市场持有头寸可获得 holding rewards（2026 年 6 月帮助中心称约 3.25% 年化）",
+   "如被提示，及时完成 KYC/自我认证（社区有大额交易者收到'Self Certification Required'提示的报告，未经 Polymarket 证实），只认 polymarket.com、x.com/polymarket 与官方 Discord 的公告"
+  ],
+  "name": "Polymarket Perps",
+  "notes": "不存在积分项目——挖矿纯粹是对一次未宣布分发的押注，而且 Polymarket 还在权衡 IPO/股权路线（Bloomberg 2026 年 10 月），这与面向散户的大范围空投在结构上是冲突的。刷量/多账户挖矿很可能被女巫检测打折。任何今天出现的'领取 POLY'网站都是骗局；实际发放的奖励是 pUSD，不是 POLY。交易亏损与手续费是真实成本。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "confirmed — Docs state all JANE emissions go to liquidity providers until a 'final mint'; JANE is non-transferable until then, TGE/final mint planned for 2026 with no date set as of 17 Nov 2026; 144.5M JANE emitted by 28 Oct 2026.",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://usethebitcoin.com/airdrop/3jane-airdrop-guide/",
+   "https://airdrops.io/3jane/"
+  ],
+  "farm_steps": [
+   "打开 3Jane Supply：https://www.3jane.xyz/（只认 app.3jane.xyz），在以太坊上存入至少 1,000 USDC 以铸造 USD3（高级档）——JANE 按每日余额快照累积",
+   "追求更高收益/风险，可将 USD3 质押为 sUSD3（次级档，先承担损失；锁仓 1 个月，之后有冷却期 + 赎回窗口）——sUSD3 有自己的每周 JANE 下限（2026 年 6 月为每周 300,000，对比 USD3 的 1,250,000）",
+   "每 7 天在 Farm 页面领取一次已锁定的 JANE；保持仓位持续开放而非频繁进出，因为累积按每日时间加权快照计算",
+   "可选：开通 Levered Callable Capital（LCC）：在 USDC 额度上作出 Promise（最低 Promise 为 25,000 美元；质押 7.5% 即最低 1,875 美元），按全部 Promise 金额每年 1.25% 的费用获得 USDC（每周支付）外加 JANE；被调用时有 9 天时间出资，出资后获得 USD3 与 0.75% 的注资奖励",
+   "通过支持的 farm 提升排放：向 3Jane Morpho 金库提供 USDC、在 Curve 上提供 USD3/frxUSD 流动性，或在 Pendle 上将 USD3 拆分为 PT/YT；分享推荐链接可分得每周 50,000 JANE 的推荐池（被推荐人在 LCC Promise 上可获得最高 1.25 倍 JANE 加成）"
+  ],
+  "name": "3Jane Lending",
+  "notes": "这是实时代币挖矿，不是追溯空投——但 JANE 在最终铸造前处于锁定/不可转让状态，最终铸造日期未定，最终供应量区间很大（11.1 亿–66.7 亿），所以挖到的 JANE 价值无法预知。底层风险真实存在：资金池为美国加密用户与金融科技消费/SMB 贷款提供无抵押 USDC 信贷额度；sUSD3 先吸收损失。以太坊/Solana 上其他名为 JANE 的代币不是 3Jane 的 JANE。未宣布其他追溯空投。",
+  "points_program": "JANE Liquidity Mining (locked JANE emissions — not a points program)"
+ },
+ {
+  "airdrop_status": "no-announcement — No points program, token, or airdrop announcement found from Clearstar itself; its Morpho vault pages only note vaults 'may benefit from points campaigns' run by underlying collateral issuers.",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://app.morpho.org/base/vault/0x09832347586E238841F49149C84d121Bc2191C53/clearstar-eth-reactor",
+   "https://dappradar.com/dapp/clearstar",
+   "https://www.rootdata.com/projects/detail/Clearstar%20Labs?k=MjQ4Mjg%3D"
+  ],
+  "farm_steps": [
+   "在 https://clearstar.xyz 浏览其 curated vault 清单，选一条链/资产（如 Base 上的 Clearstar ETH Reactor），先读 Morpho 上的 vault 配置、费用与风险披露",
+   "在 Morpho（app.morpho.org）对应 vault 页面连接钱包，存入 ETH/WETH 或稳定币成为 depositor，仓位按 curator 策略自动再平衡",
+   "定期（每月）检查 vault 的 APY、分配与底层抵押品激励：若底层资产发行方有积分活动（如 Morpho/Rewards 页面所示），收益可能叠加第三方积分",
+   "关注 Clearstar 官方 X/网站公告：若日后推出自有积分或代币，早期 depositor 是最可能的追溯对象",
+   "退出时在 Morpho vault 页面赎回份额，注意底层市场流动性与 3 天 timelock 带来的再平衡延迟"
+  ],
+  "name": "Clearstar",
+  "notes": "风险：DIA 数据显示 Clearstar 未公布审计报告；作为 curator 它不托管资金但可再平衡分配，底层抵押品被盗/脱锚风险仍在；无自有积分，撸法只是通用存款+蹭第三方激励，不要为并不存在的空投加仓。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "rumored — 官方博客宣布 b14g Point Program 已上线、BTC 存款人可累积积分，但未查到代币名称、TGE 日期或积分兑换空投的官方承诺。",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://paragraph.com/@b14g",
+   "https://cryptocoin.news/staking-providers/b14g/",
+   "https://mempoolbrief.com/articles/b14g-reopens-staking-after-97-05-million-core-exploit"
+  ],
+  "farm_steps": [
+   "在 https://www.b14g.xyz/ 打开 Launch Portal，连接支持的 BTC/Core 钱包，先确认当前存款、质押与提现功能是否正常开放",
+   "通过 b14g 存入 BTC 参与 Babylon/Core 双重质押（dual-staking），按存入量与持有时长累积 b14g Points；可同时叠加 Babylon 积分",
+   "定期在官网/官方公告核对积分余额与规则变化，留意积分是否仍在发放（项目方曾暂停合约修复漏洞）",
+   "如持有 CORE，可在同一平台参与 CORE 质押（Merge Staking/Observer Nodes 相关），但先确认奖励与解锁条件",
+   "关注官方 X 与博客的赔付/恢复进展：2026-10-31 漏洞受害者通过 app.b14g.xyz/recovery 按周申领 CORE 赔付，与新存款无关"
+  ],
+  "name": "b14g",
+  "notes": "高风险：2026-10-31 零金额提现漏洞导致约 97.05M CORE（约 $1.47M）被盗，涉及 91 个质押订单；Core 硬分叉追回 68.15M CORE（约 70.2%），剩余靠未来质押收入分期赔付且不保证全额。TVL 一个月内跌约 62.7%。新存入前务必确认合约已修复、提现正常，且只用可承受损失的资金。",
+  "points_program": "b14g Point Program"
+ },
+ {
+  "airdrop_status": "rumored — 团队早在 2022 年宣布治理代币 SPICE（含 30M SPICE 的 GEL lockdrop），但截至 2026-07 的核查仍无已验证的 TGE/发放；第三方指南仍称早期 LP 与 GEL 持有者'可能'获得空投，无官方日期与分配方案。",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://coinmooner.com/airdrops/arrakis-finance",
+   "https://www.onchainatlas.org/arrakis-finance/history/",
+   "https://linity.com/opportunities/arrakis"
+  ],
+  "farm_steps": [
+   "在 https://arrakis.finance/ 打开 Arrakis Pro/vault 面板，连接以太坊/Polygon/Optimism 等钱包，浏览面向项目方的 vault 与面向用户的流动性 vault",
+   "选择一个有真实手续费收入的 vault（如 ETH/LST 相关池），存入代币提供集中流动性，赚取交易费与 vault 收益；按月复查仓位并再平衡",
+   "如持有 GEL，可关注 Gelato/Arrakis 官方渠道是否重启与 SPICE 相关的 lockdrop（2022 年的 lockdrop 已结束，不要买入已过期的预期）",
+   "关注 Arrakis 官方 X/Discord 关于 Modular/Pro 与 SPICE 的任何新公告，SPICE 若重启将是第一信号源",
+   "记录存款时间、金额与交易哈希，保留早期 LP 证据以备可能的追溯快照"
+  ],
+  "name": "Arrakis Modular",
+  "notes": "风险：SPICE 承诺已 4 年未兑现，V1 合约仓库 2026-06 已归档弃用；不要为 SPICE 传闻高价买入 GEL。LP 有无常损失风险，波动池需主动管理；Arrakis 现主营 B2B 做市（Arrakis Pro），散户 vault 规模小、选择少。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "rumored — 官方 thUSD Points 活动真实且进行中（2026 年 6-7 月启动，S1 为 thBILL），但官方未宣布代币、TGE 或积分兑换比例；多家追踪器仅将其列为'Confirmed'候选项目，不等于官方确认空投。",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://coinlaunch.space/events-contests/theo-network-airdrop/",
+   "https://www.swanbluechip.com/rewards/p/theo/",
+   "https://criptomoneda.ninja/en/airdrops/theo-network/"
+  ],
+  "farm_steps": [
+   "在 https://app.theo.xyz/ 连接钱包，先完成 KYC/地区准入检查（如适用），用 USDC/USDT 买入或铸造 thUSD",
+   "持有 thUSD（钱包内约 2x 积分）或质押为 sthUSD（约 1x），在 app 内 Rewards 页查看实时积分",
+   "存入 Core Vault（约 2x，3 个月锁仓，约 6.5% APY）或 Core+ Vault（约 4x，6 个月锁仓，约 7.2% APY）以获得最高原生倍数；或存入 Boost Vault（Morpho 策略，约 2x，约 11% APY）",
+   "在 app 内领取推荐码并分享：推荐人按被推荐 TVL 获得最高 10% 积分加成（分档），被推荐人用码存 sthUSD 得 10% 加成，需持有满 7 天才生效",
+   "每周复查积分结算（每周发放），并做 Guild.xyz 上的社交任务以争取 Discord 角色/额外分配；留意 thUSD 脱锚与 vault 锁仓期的退出限制"
+  ],
+  "name": "Theo Network thUSD",
+  "notes": "风险：需真金白银存入，APY 与倍数为历史/截图观察值（2026-11-27），官方可随时更改且积分不保证兑换代币；Core/Core+ vault 有 3-6 个月锁仓，提前退出受限；thUSD 为 RWA/收益型美元资产，有底层资产与对手方风险。不要只为积分锁仓超出承受能力的金额。",
+  "points_program": "thUSD Points"
+ },
+ {
+  "airdrop_status": "rumored — Arcus Points Season 1 真实进行中（2026-10-01 上线，每周三 15:00 ET 固定发放 250,000 分，最晚至 2027 上半年结束），但官方未宣布代币或空投；唯一代币表态是 dYdX 创始人 Antonio Juliano 2026-06-30 的附条件说法（若有未来代币，将为 dYdX 社区预留分配），且协议条款 Annex C 明确积分不保证 TGE/空投。",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://airdrops.io/arcus/",
+   "https://arcusguide.com/ecosystem/arcus-points-airdrop",
+   "https://theblockverse.co/arcus-airdrop/"
+  ],
+  "farm_steps": [
+   "在 https://arcus.xyz/ 注册并连接钱包（或 Google 登录），确认所在地区不在受限名单（美/加/英等不可用），存入 USDC/USDT/BTC 等作为保证金",
+   "交易现货股票代币（0% 现货费）与永续合约（最高 50x）：积分按交易量与交易质量加权，股票代币交易、美股非交易时段交易、做市、保留保证金均可加分；用 Robinhood Wallet 路由可能有加成",
+   "获取 perps 邀请码：现货开放，永续需邀请码；每 $1M 永续交易量（含直接推荐人交易量）可获得 1 个新邀请码，兑换后 30 天内须入金或交易否则失效",
+   "每周三 15:00 ET 后在 Points Dashboard 查看当周积分与排行榜；分享推荐链接赚取推荐积分与三级手续费返佣（10%/3%/2%）",
+   "参加限时竞赛：Real World Rewards RWA 永续竞赛 2026-12-07 至 12-21，奖池 $20,000 + 20,000 积分，需 RWA 永续 taker 量满 $100K 才有资格（勿为参赛过度加杠杆）"
+  ],
+  "name": "Arcus Perps",
+  "notes": "高风险：2026-11-09 子账户转账漏洞被盗 $2,234,391 USDG，Arcus 称已用国库全额赔付、用户余额未受影响，但事件本身说明新链新所风险；50x 杠杆可爆仓，洗盘/自成交会被扣分或取消资格；积分可被官方追溯调整/撤销，且无积分兑代币的兑换率。",
+  "points_program": "Arcus Points"
+ },
+ {
+  "airdrop_status": "no-announcement — 未查到 Keyrock 的积分项目、代币或空投公告；DefiLlama 收录该 curator 时代币栏为 N/A。Keyrock 是做市商/投资机构，以 Morpho vault curator 身份出现。",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://defillama.com/protocol/keyrock?tvl=false&events=false&incentives=true",
+   "https://github.com/DefiLlama/DefiLlama-Adapters/pull/20817",
+   "https://app.morpho.org/ethereum/vault/0x04422053aDDbc9bB2759b248B574e3FCA76Bc145/keyrock-usdc"
+  ],
+  "farm_steps": [
+   "在 Morpho 官网 curator 页 https://app.morpho.org/ethereum/curator/keyrock 查看 Keyrock 的 vault 清单（如 Keyrock USDC、Keyrock RLUSD、Keyrock Prime USDT）",
+   "选一个 vault（如以太坊 Keyrock USDC，0x04422053aDDbc9bB2759b248B574e3FCA76Bc145）阅读其链上策略、费用（USDC vault 表现费 5%）、timelock 与市场分配",
+   "在 Morpho vault 页面连接钱包存入对应资产（USDC/USDT/RLUSD），获得 ERC-4626 份额，赚取借贷利息与可能的 Morpho/市场激励",
+   "每月检查 vault APY 与分配变化：最大 vault 在 Circle Arc 链上（约 $75M），其 APY 在核查时接近 0%甚至为负，勿只看 TVL 大小选 vault",
+   "退出时在 Morpho 上赎回份额，注意底层市场流动性；同时关注 Keyrock 官方渠道是否日后推出任何用户激励（目前没有）"
+  ],
+  "name": "Keyrock",
+  "notes": "风险：Keyrock 是机构型 curator，无面向散户的积分/空投预期，存款收益就是借贷利息本身；Arc 链大 vault 收益极低，存入前务必看 APY 而非 TVL；vault 角色（owner/curator/sentinel）多为单钥控制，存在治理集中风险；USDC 等资产本身有冻结/合规风险。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "rumored — Shift Protocol（shiftdefi.com）有真实的积分项目：存 vault 按金额与时长赚 Shift Points，推荐赚 5%，TGE 列在路线图上但无日期、无分配方案；官方未确认空投。",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://airdrops.io/shift-protocol/",
+   "https://airdropbee.com/shift-protocol-airdrop/",
+   "https://airdropcomp.com/airdrops/shift-defi/"
+  ],
+  "farm_steps": [
+   "在 https://shiftdefi.com/ 点 Launch App 打开应用，连接钱包并切换到 Base 网络，准备 USDC 与少量 ETH 作 gas",
+   "存入 Paradex vault（当前唯一/主要 live vault，约 8% APY）：输入 USDC 金额并确认存款，积分按存款规模与持有时长自动累积",
+   "查看是否开放 hibaUSD 预存款 vault（与 Hibachi 合作的动态 vault，Arbitrum 上用 USDT0）：可同时赚 1x Lighter S3 积分与 1.3x-2x Hibachi 积分（以官方页面为准）",
+   "分享推荐码赚取被推荐地址积分的 5%（不扣减对方）；Ethos Score 高于 1400 的钱包据称可得全部 vault 存款 20% 积分加成，先在官方公告核实该活动是否仍有效",
+   "每月复查新 vault 上线（官方称计划扩展到更多链与协议）与积分规则，积分在 app 内追踪；只在官方域名操作，警惕仿冒"
+  ],
+  "name": "Shift DeFi",
+  "notes": "注意同名混淆：Solana 上的 SHIFT（tokenized stocks，shiftrwa.xyz，SHFT）是另一个项目，其 Snag 忠诚计划/积分活动显示已于 2026-09-30 过期，不要把两个 SHIFT 的积分混为一谈。风险：Shift vault 为 delta-neutral/永续策略，依赖 Paradex/Hibachi 等外部协议，有智能合约与策略风险；积分无兑换承诺，TGE 可能永不发生。",
+  "points_program": "Shift Points"
+ },
+ {
+  "airdrop_status": "no-announcement — 未查到 Re7 Labs 自有积分项目、代币或空投公告；其定位是 Re7 Capital 的创新/资管部门，做 Morpho/Euler 等平台的 curator 与 LRT vault（如 rstETH）。",
+  "confidence": "low",
+  "evidence_urls": [
+   "https://x-ray.me/actor/re7-labs",
+   "https://help.walt.io/article/944-usdt-earn-with-re7-labs",
+   "https://forum.morpho.org/u/re7-labs"
+  ],
+  "farm_steps": [
+   "在 https://www.re7labs.xyz 确认 Re7 当前管理的 vault/策略清单与合作平台（Morpho、Euler、Gearbox、Midas 等），选一条可公开参与的路径",
+   "如走 Morpho/Euler：在对应平台找到 Re7 curated vault，连接钱包存入 ETH/稳定币，赚取底层借贷或再质押收益；rstETH 持有者据 2025 年报道可叠加赚取多个再质押生态积分（如 EigenLayer 相关），以各底层协议当时的规则为准",
+   "如走 Midas/Walt 的 USDT Earn with Re7 Labs（mRE7YIELD）：注意 Walt 页面称仅 2026-08-14 之前已存款的用户可参与，新用户可能无法加入，先在官方页面核实准入",
+   "每月复查 vault 的 APY、分配与底层协议激励（如 Pendle/Morpho 奖励），Re7 策略常把资金投向有积分的协议，可间接叠加第三方积分",
+   "关注 Re7 官方 X/网站：若日后推出自有产品积分或代币，早期 vault 存款人是最可能的追溯对象；退出时注意部分策略赎回需最长 14 天"
+  ],
+  "name": "Re7 Labs",
+  "notes": "风险：无自有积分，所谓'撸 Re7'本质是存款赚收益+蹭底层协议积分，收益与积分均不保证；机构型 curator 的 vault 常有准入门槛/锁定期（如 mRE7YIELD 赎回最长 14 天）；底层涉及再质押与杠杆策略，智能合约与脱锚风险叠加。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "no-announcement — 未查到 Valos 的积分项目、代币或空投公告；其为机构级 RWA 私募信贷平台（Monad 链上 vUSD 借贷 vault），面向大型机构与专业投资者。",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://airdropcomp.com/airdrops/valos/",
+   "https://defillama.com/protocol/valos",
+   "https://defillama.com/rwa/asset/VUSD",
+   "https://ketjuresearch.com/register/valos/"
+  ],
+  "farm_steps": [
+   "在 https://valos.io/ 阅读产品说明与准入要求，先确认自己是否符合投资者资格（机构/专业投资者、许可国家）；不符合则不要尝试",
+   "如符合资格：按官网流程完成 KYC/准入，获取 AUSD 入金通道，了解 vUSD（ERC-4626 份额代币）的申购与赎回规则",
+   "通过官方渠道存入 AUSD 参与 RWA -backed lending vault（底层为对做市商、主经纪商、交易所等机构的贷款应收账款），赚取约 6.4% 原生收益（以 DefiLlama/RWA 页面当时数据为准，浮动）",
+   "定期查看 Valos 官方贷款仪表盘监控底层贷款与抵押品状态；每月复查净值与收益",
+   "退出时按官方赎回流程以 AUSD 赎回份额：注意 RWA.xyz 称最低赎回为 100,000 AUSD，小额资金可能无法参与或退出"
+  ],
+  "name": "Valos",
+  "notes": "风险极高且门槛高： permissioned（许可制）产品，未公布审计报告；底层为私人信贷，借款人违约或抵押品贬值会直接造成损失；100,000 AUSD 最低赎回额意味着散户基本无法参与；无积分/空投，'撸'的预期应为零，只适合符合资格的机构资金赚取 RWA 收益。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "rumored — 未查到 K3 Capital 自有积分或代币的官方公告；唯一信号是第三方追踪器 CryptonEquity 将其列为'Confirmed'pre-TGE 候选（无细节），以及 K3 参与管理的合作 vault 可赚第三方积分（Neutrl Points/Origin、USD.AI Allo Rewards），属于间接积分而非 K3 空投。",
+  "confidence": "low",
+  "evidence_urls": [
+   "https://www.cryptonequity.com/airdrops/",
+   "https://app.morpho.org/unichain/vault/0xfA355999c12C63c465c591daf9C462e14ACf470b/k3-capital-eth-maxi",
+   "https://usd.ai/blog/usdai-launches-on-arbitrum-autovaults",
+   "https://castlelabs.io/research/upshift-institutional-grade-yield"
+  ],
+  "farm_steps": [
+   "在 https://k3.capital 查看 K3 的 vault/策略清单，选公开可参与的 vault（如 Morpho 上的 K3 Capital ETH Maxi，Unichain，WETH 存入）",
+   "在 Morpho（app.morpho.org）对应 vault 页连接钱包存入资产，赚取借贷收益；先读费用（ETH Maxi 表现费 10%）与 3 天 timelock",
+   "如想赚合作方积分：关注 K3 参与管理的 Neutrl 预存款 vault（Plasma 链，NUSD，Neutrl Points/Origin 计划）与 USD.AI AutoVaults（Arbitrum，K3  curated，Allo Rewards 积分可兑换 ICO 额度或空投），均以合作方官方页面规则为准",
+   "在 Euler 上找 K3 Capital 相关 vault（如 Plasma 的 USDT0 vault）比较 APY 与流动性，选其一参与，不要多 vault 重复存入同一策略",
+   "每月复查各 vault 的 APY、分配与合作方积分活动是否仍在发放；关注 K3 官方 X 是否发布自有代币/积分消息（目前没有）"
+  ],
+  "name": "K3 Capital",
+  "notes": "风险：DIA 记录 K3 在 2026-11-18 发生一起安全事件、损失约 $3.4M，存入前务必核实事件原因与赔付情况；K3 为 Nexo Capital 旗下机构资管臂，无散户积分承诺，CryptonEquity 的'Confirmed'标签无官方佐证、不可当作空投保证；合作方积分（Neutrl/USD.AI）规则由合作方制定，随时可变。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "rumored：无官方积分/空投公告，只有第三方撸毛指南将其列为推测性空投和 Telegram 上的 waitlist 传闻，未见官方确认",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://airdropcomp.com/airdrops/lofty/",
+   "https://investors.defillama.com/protocol/lofty",
+   "https://swapspace.co/blog/best-rwa-tokenization-platforms"
+  ],
+  "farm_steps": [
+   "在 https://www.lofty.ai 注册并完成 KYC（需年满 18 岁，核查所在司法辖区是否被允许），连接 Algorand 钱包",
+   "用银行转账或信用卡入金，购买单个美国出租房的份额代币，单份约 50 美元起",
+   "持有份额收每日租金分红（以 USDL 结算），可复投或提现",
+   "需要退出时在 Lofty 二级市场挂单卖出份额，成交取决于能否找到买家，无固定锁定期",
+   "关注 Lofty 官方 X/公告，官方若发布积分或空投消息会先出现在那里"
+  ],
+  "name": "Lofty",
+  "notes": "风险：无官方积分/空投，撸空投纯属推测；需 KYC；买入费 2.5%、卖出费 3%；房产份额流动性差、可能折价；DIA 数据称未公布审计报告；租金收益因房源差异大，个别房源可能无租金收入。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "no-announcement：截至 2026-10-12 的核查明确写明未找到官方 Ember 代币或积分项目，官网 FAQ 称金库代币只是收据凭证，不是 Ember 协议代币",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://www.jewelswap.io/blog/what-is-ember-protocol",
+   "https://defillama.com/rwa/platform/ember"
+  ],
+  "farm_steps": [
+   "打开 https://ember.so/ 浏览金库列表，确认目标金库的链（Sui/以太坊/Base 等）、存款资产与赎回期",
+   "存入 USDC 等指定资产到金库，如 Ember Earn（eEARN，目标年化约 10%，赎回期 3 天）或 Bitwise Premium+ RWA Vault（PPLUS，杠杆 RWA 策略）",
+   "持有收据代币（如 eEARN/PPLUS/HIGH），收益体现在收据代币价格上涨而非另行发放奖励",
+   "按需在官网或对应链上发起赎回，注意部分金库赎回按 NAV 结算、有 T+3 至 T+7 的等待期",
+   "关注 Ember 官方 X（@EmberProtocol）与官网公告，核查是否日后推出积分项目"
+  ],
+  "name": "Ember",
+  "notes": "风险：无积分/空投承诺，存款只赚策略收益；部分 RWA 金库有 KYC 或司法辖区限制（如 PPLUS 仅限非美国人士）；杠杆 RWA 金库（如 PPLUS 最高 5 倍杠杆、15% 业绩费）波动与清算风险高于普通稳定币金库；注意勿把同名游戏代币 Ember Sword 的 $EMBER 或其他 Ember 混淆为本协议代币。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "rumored：官方未正式宣布空投（2026-06-09 的 Medium 文章明确称空投未正式宣布、目前无代币）；第三方追踪站 CryptonEquity 将其列为 Confirmed/Pre-TGE，但这不是官方公告",
+  "confidence": "low",
+  "evidence_urls": [
+   "https://gamilabs.medium.com/gamilabs-vault-airdrop-how-to-position-yourself-for-maximum-allocation-cc99416a57af",
+   "https://www.cryptonequity.com/airdrops/",
+   "https://www.diadata.org/map/defi-vaults-lending/protocol/gami-labs/"
+  ],
+  "farm_steps": [
+   "打开 https://gamilabs.io/ 的 Vaults 页面（gamilabs.io/vaults），连接钱包，浏览各链金库",
+   "存入 USDC 等资产到旗舰金库，如以太坊上的 GAMIUSDC（约 9% APY）或 Stellar 上的 earnUSDC（约 10% APY， via Upshift）",
+   "分散到多个策略类型金库（借贷、流动性、结构化收益），并长期持有以争取快照权重",
+   "关注 @GamiLabs 的 X 与 Substack，留意官方是否发布积分或空投规则",
+   "留意其底层合作协议（Morpho、Curve、Silo、Pendle、Spectra）的积分活动，部分金库可能叠加合作方积分"
+  ],
+  "name": "Gami Labs",
+  "notes": "风险：无官方积分项目，空投纯属推测，存了也可能什么都没有；协议仅上线约 6 个月，DIA 数据称未公布审计报告；部分金库为异步赎回（约 2 天 NAV 结算期）；业绩费约 10%；底层叠加多个协议，任一环节出问题都可能影响资金；注意 Coinshift x Gami x CURATED 合作中提到的 30x 积分是合作活动的说法，未证实是 Gami 自身积分项目。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "rumored：未找到官方积分或代币公告，官网与文档只讲金库托管；第三方追踪站 CryptonEquity 将其列为 Confirmed/Pre-TGE，但这不是官方公告",
+  "confidence": "low",
+  "evidence_urls": [
+   "https://armitage.wintermute.com/",
+   "https://armitage.wintermute.com/docs/deposit-guide",
+   "https://app.morpho.org/curator/armitage",
+   "https://www.cryptonequity.com/airdrops/"
+  ],
+  "farm_steps": [
+   "打开 https://armitage.wintermute.com 挑选金库层级（Prime 保守型或 Select 平衡型），或直接在 Morpho 上搜索 Armitage 托管的金库",
+   "在 Morpho 金库页连接 EVM 钱包（MetaMask/Rabby 等），确认所在网络与存款资产（如 USDC/USDT/WBTC）",
+   "批准并存入资产到 Morpho Vault V2 合约，收益在金库内复利累积",
+   "定期查看金库 APY 与可提取流动性，Wintermute USDC Select V2 等金库约 4-6% 净 APY，当前业绩费与管理费为 0%",
+   "关注 Wintermute/Armitage 官方公告，核查是否日后推出积分或代币"
+  ],
+  "name": "Armitage by Wintermute",
+  "notes": "风险：无官方积分/空投，存款只赚借贷收益；Wintermute 本身是做市商，Armitage 是其链上金库托管业务，发行自有代币的可能性未证实；Morpho 金库面临智能合约、抵押品、预言机、流动性与坏账风险；部分金库（如 Pendle 生态金库）业绩费 5-10%，且底层 PT 资产风险较高；个别金库（如 Confidential WBTC）需经 Zama 应用转换，流程更复杂。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "no-announcement：Bytes 积分自 2025 年 11 月随 Monad 主网上线起发放，但官方未公布 Bytes 如何兑换、分配比例、快照或领取时间；其服务条款第 17 条称尚未发行与协议相关的治理或效用代币，未来代币分发需另行制定资格条款",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://zeneca.farm/curvance",
+   "https://boxmining.com/curvance-cve-token-airdrop-guide/",
+   "https://www.airdropstop.com/airdrops/curvance"
+  ],
+  "farm_steps": [
+   "打开 https://app.curvance.com，进入 Bytes 页面连接钱包，查看 Overview/Ranks/Leaderboard/Referral 四个标签与个人 Bytes 排名",
+   "在 Monad 链的 Curvance 市场存入资产（如蓝筹、LST、稳定币或金库代币）作抵押，存款在作抵押期间仍继续赚取收益",
+   "用抵押品借出资产并可循环存入以放大敞口（looping），存款、借款与结算是赚取 Bytes 的行为（据第三方评测）",
+   "通过 Referral 标签获取推荐码并邀请他人，赚取推荐相关 Bytes",
+   "定期查看 Bytes 页面与官方文档/博客，核查 Bytes 兑换 CVE 的规则是否公布"
+  ],
+  "name": "Curvance",
+  "notes": "风险：Bytes 不等于 CVE 空投，兑换比例与分配份额均未公布，第三方评测称 Polymarket 对其 2026 年底前发币的隐含概率仅约 15-16%；Bytes 已发放超 4.26 亿（截至 2026-10-29），总量大可能稀释单点价值；循环借贷有清算风险，利率与激励会过期变化；存款收益的 15% 归 veCVE 持有者，借贷利息另有 DAO 费用；只在 Monad 主网运行。",
+  "points_program": "Bytes"
+ },
+ {
+  "airdrop_status": "rumored：Amps 积分项目真实存在，官方称代币供应中相当大一部分将保留给 Season 0 与 Season 1 的 Amps 持有者，代币代号 DCBL，路线图称代币预计 2026 年 Q4 及之后推出，但无 TGE 日期、无领取页面，空投未正式确认",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://usethebitcoin.com/airdrop/decibel-airdrop-guide/",
+   "https://cryptorank.io/drophunting/decibel-activity1006",
+   "https://dropit.space/en/airdrop/decibel"
+  ],
+  "farm_steps": [
+   "打开 https://app.decibel.trade/trade 连接钱包（支持 EVM、Solana、Sui、Aptos 钱包），从持有 USDC 的链入金，平台会桥接到 Aptos 上的交易账户",
+   "交易永续合约或现货赚取 Amps，每日交易量满 500 美元即计入连续交易 streak，长期持仓、交易多个市场、低流动性市场有加成，杠杆倍数适中时加成最高",
+   "可选择将 USDC 存入 DLP 金库，Amps 按金库权益与存入时长累积，每笔存款锁定 72 小时",
+   "在 Points 仪表盘查看 Amps，累计交易量满 25,000 美元后解锁推荐码，推荐人可得被推荐人 Amps 的 10%",
+   "关注 @DecibelTrade 官方 X 与文档，核查 TGE 与 Amps 兑换规则"
+  ],
+  "name": "Decibel",
+  "notes": "风险：Amps 不保证兑换成代币或有价值，服务条款允许以现金/USDC/USDT 支付奖励部分，甚至可能无奖励；杠杆最高 50 倍，可能爆仓亏损本金；刷量会被反女巫机制（行为/设备/网络信号）取消资格；做市商吃单费约 0.045%、挂单 0.015%，刷量成本高；不对美国、巴拿马、安大略（加拿大）等司法辖区居民开放；谨防假冒 DCBL 领取网站，官方尚未开放任何代币领取。",
+  "points_program": "Amps（Season 1）"
+ },
+ {
+  "airdrop_status": "no-announcement：截至 2026-11-26 的核查（查阅官方文档与条款）明确称 Phoenix 未宣布代币、无积分项目、无空投，迄今支付的奖励均为 USDC；个别第三方聚合站声称其有积分挖矿，与官方文档核查结论矛盾，不可采信",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://solanaguides.com/phoenix-perpetuals-guide-2026-on-chain-perps-by-ellipsis-labs-beta-airdrop-setup",
+   "https://www.airdropsea.app/phoenix-trade"
+  ],
+  "farm_steps": [
+   "打开 https://phoenix.trade 注册（需在注册时填推荐码才享 10% 手续费折扣，首 1 亿美元交易量有效），连接 Solana 钱包并入金 USDC",
+   "在 17 个 Tailwind 合格市场（BTC、ETH、SOL、HYPE 及 2026-11-09 新增的股票/ETF/ZEC/NEAR/LIT/BNB 等）持有永续仓位并支付资金费，可获 10% 资金费返还，总敞口达 100 万美元以上返还 15%，每日以 USDC 发放到保证金账户",
+   "正常交易永续合约即可积累链上交易记录（吃单费 0.035%、挂单 0.005%），以备未来若官方推出积分项目时作为早期用户凭证",
+   "累计交易量满 10,000 美元后可生成自己的推荐码，推荐人可得直接推荐 20%、二级 10% 的手续费分成（USDC，周结，最低 1 美元）",
+   "关注 Phoenix 官方公告，核查是否推出积分或代币（Flight Club 已于 2026-08-23 结束，共发放 42 万 USDC）"
+  ],
+  "name": "Phoenix Perp",
+  "notes": "风险：无积分/无代币，刷交易量撸空投是押注一个不存在的项目；Tailwind 返还只对实际支付资金费的持仓有意义，频繁交易会产生手续费与资金费净成本；杠杆交易可能爆仓；美国及受制裁司法辖区不可用，官方可封禁受限用户钱包并平仓；曾有 Solana 生态的 Phoenix Frontier Traders 活动（2026-09-21 至 11-07）等第三方/合作活动，不等同于 Phoenix 官方积分项目。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "confirmed：官方博客《Introducing IPOR Fusion Points》（2025-10-24）明确写明 Points = Future $FUSN airdrop；但兑换比例由 Fusion DAO 经济工作组日后决定（IIP-28），无 TGE 日期",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://ipor.io/news/introducing-ipor-fusion-points-6666d85abe8a",
+   "https://app.ipor.io/fusion/points",
+   "https://www.dropfarm.net/airdrop/ipor-fusion/"
+  ],
+  "farm_steps": [
+   "打开 https://app.ipor.io/fusion 连接钱包，进入 Fusion Points 仪表盘（app.ipor.io/fusion/points）查看任务与排行榜",
+   "存入 Fusion 金库赚取积分：基础 1 积分/$100 TVL/天，IPOR DAO 管理的金库 10 倍，其他 Fusion 金库 5 倍",
+   "向 IPOR AMM 流动性池提供流动性，积分 15 倍（最高倍数），可选择质押 ipToken 获取额外奖励",
+   "完成仪表盘上的内部与外部生态任务，如持有 Pendle YT 或 stETH 的 SY Fusion looping 市场 LP，部分金库还叠加合作平台积分",
+   "邀请他人加入，赚取被邀请人 Fusion Points 的 10% 作为推荐奖励"
+  ],
+  "name": "IPOR Fusion",
+  "notes": "风险：积分转 $FUSN 的兑换比例、快照与 TGE 时间均未定，官方承诺不稀释/不无限延期但可能有多个赛季；排行榜高度集中（截至核查时 7070 用户、总量 16.5 亿分，第一名 1.37 亿分），后来者单点价值可能很低；金库与 AMM 均有智能合约与无常损失/策略风险；第三方称 IPOR 将 1:1 迁移至新代币 $FUSN（总量 1 亿），该说法未在官方积分博客中证实，需以官方公告为准。",
+  "points_program": "Fusion Points"
+ },
+ {
+  "airdrop_status": "rumored：无官方积分或代币公告；仅有官方 waitlist/白名单（免费填表，约 1 分钟），以及第三方将其列为推测性空投，白名单入选不保证获得访问权",
+  "confidence": "medium",
+  "evidence_urls": [
+   "https://usethebitcoin.com/airdrop/3f-labs-airdrop-guide/",
+   "https://keepshare.info/dapp/3f-32565",
+   "https://coindropster.com/airdrop/3-f-labs-activity1138",
+   "https://airdropcomp.com/airdrops/3f/"
+  ],
+  "farm_steps": [
+   "打开 https://www.3f.xyz/ 填写 waitlist 表格提交申请，等待官方开放访问（应用仍处于 private beta）",
+   "获得访问权后连接钱包，存入代币化 RWA 抵押品（如 wFALCONX、wMGLO、wJAAA 等）到 3F 金库",
+   "设定杠杆倍数，由 3F 在 Morpho 上自动执行借入稳定币再买入抵押品的循环杠杆操作",
+   "每月复查仓位：按需追加保证金或再平衡，避免抵押品价格下跌或借贷利率上升导致清算",
+   "关注 3F 官方 X 与公告，核查是否推出积分项目或空投规则"
+  ],
+  "name": "3F",
+  "notes": "风险：无积分/空投承诺，waitlist 只是表达兴趣；杠杆 RWA 仓位风险高，抵押品多为代币化信贷/国债类资产，流动性与清算风险并存；协议仅上线约 6 个月，DIA 数据称未公布审计报告；TVL 约 4486 万美元集中在以太坊单链；第三方称其融资 475 万美元（Maven 11、GSR 等参投），融资不等于会发币空投。",
+  "points_program": "none-found"
+ },
+ {
+  "airdrop_status": "rumored：Season 1 积分项目真实存在（2026-10-12 开始，最迟至 2027 年 Q1 结束），积分条款称积分“可能是未来代币分发的考虑因素之一”，但无 TGE 日期、无积分兑换代币的方案，空投未正式确认；另注意任务给的 Bridge 分类与实际不符，TxFlow 实际是自有 L1 上的永续合约交易所，积分来自交易而非跨链桥",
+  "confidence": "high",
+  "evidence_urls": [
+   "https://airdrops.io/txflow/",
+   "https://usethebitcoin.com/airdrop/txflow-airdrop-guide/",
+   "https://caawnews.com/airdrops/txflow-airdrop-daily-trading-blitz-1000000-fee-credits/"
+  ],
+  "farm_steps": [
+   "在官方 Discord（经官网 docs 的官方链接进入）获取 access code，或用可信推荐码，在 https://txflow.com/ 的应用（app.txflow.com）注册，可用邮箱/Google/X 或 EVM 钱包登录",
+   "存入 USDC（最低 5 USDC，支持 Arbitrum/Base/以太坊/Polygon/Solana 的原生 USDC，应用内桥接），签署一次性 Enable trading 消息",
+   "每周参与永续合约交易赚取 Season 1 积分：每周一至周一（UTC）为一个 epoch，周二发放，每周交易者池 125 万分，按交易量、持仓、活跃时长、手续费、TVL 贡献与推荐评分（具体权重未公开），做市与吃单均计分",
+   "在 Vaults 标签页存入 USDC 到金库，首笔金库存款有奖励活动，核查应用内条款",
+   "累计交易量满 10,000 美元后在 Referral 页获取推荐码（初始 3 个邀请名额，单日交易满 1 万美元可再解锁 3 个），推荐人分享每周推荐池（上限 15.2 万分）及被邀请人净手续费的 10%",
+   "新用户活动：在 Rewards Hub 报名，7 天内净入金至少 500 USDC、在 3 天以上交易、吃单量满 30,000 美元，可得 50 美元手续费抵扣券（以应用内实际条款为准）"
+  ],
+  "name": "TxFlow Bridge",
+  "notes": "风险：积分不可转让、不可出售，官方未承诺积分会变成代币，可随时更改评分或时间表；需 access code 才能开户，勿从随机网站购买邀请码，谨防钓鱼；美国、中国、新加坡、加拿大、英国等司法辖区受限，用 VPN 绕过可导致封号；USDC 存在 TxFlow 自有 L1 与桥上，桥虽经 OpenZeppelin 审计，但官方不公开节点等信息；杠杆永续交易可能爆仓，刷量成本为手续费与资金费。",
+  "points_program": "Season 1 Points Program"
+ }
+]
